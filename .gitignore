@@ -1,0 +1,90 @@
+# =========================
+# Python bytecode / cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Build / packaging
+# =========================
+build/
+dist/
+.eggs/
+*.egg-info/
+pip-wheel-metadata/
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Tool caches / test outputs
+# =========================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# =========================
+# Jupyter / IPython
+# =========================
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# =========================
+# IDE / editor
+# =========================
+.vscode/*
+!.vscode/settings.json
+.idea/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs / temp files
+# =========================
+*.log
+*.tmp
+*.temp
+
+# =========================
+# NLP/ML artifacts & large files
+# =========================
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+*.h5
+*.pickle
+*.pkl
+*.joblib
+*.npy
+*.npz
+
+# gensim / embeddings / vectors
+*.kv
+*.vectors
+*.wv
+*.model
+
+# GloVe or other downloaded embeddings
+glove*.txt
+word2vec*.txt
+fasttext*.vec
